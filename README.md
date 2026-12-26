@@ -1,2 +1,1 @@
-# Longken
-Longken85
+Galaxy A51
